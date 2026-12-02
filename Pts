@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TEEVO CLUB | Purposeful Teens - Empowering Teens Since 2024</title>
+
+<!-- ===== OWNERSHIP / COPYRIGHT ===== -->
+<meta name="description" content="TEEVO CLUB - Purposeful Teens Empowering Teens. Founded by Nkeafu Ajeukoh Emmanuel, Buea, Cameroon. Leadership, Purpose, Faith, Skills & Generational Impact.">
+<meta name="author" content="NKEAFU AJEUKOH EMMANUEL — Founder & President, TEEVO CLUB">
+<meta name="copyright" content="NKEAFU AJEUKOH EMMANUEL">
+<meta property="og:site_name" content="TEEVO CLUB">
+<meta property="og:title" content="TEEVO CLUB | Purposeful Teens">
+<meta property="og:description" content="A generational movement founded by Nkeafu Ajeukoh Emmanuel.">
+<meta name="robots" content="index, follow">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#0f0a2e;color:#fff;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:12px 18px;background:rgba(15,10,46,.92);backdrop-filter:blur(10px)}
+.logo{font-weight:900;font-size:20px;letter-spacing:1px}
+.logo span{color:#ffb703}
+.nav-links{display:none;gap:14px;font-size:13px;font-weight:700}
+.nav-links a{opacity:.9}
+.btn-join{background:linear-gradient(90deg,#ff7a00,#ff2e7e);padding:9px 16px;border-radius:20px;font-weight:900;font-size:13px;color:#fff;border:none;cursor:pointer;white-space:nowrap}
+@media(min-width:820px){.nav-links{display:flex}}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:100px 18px 40px;background-color:#0f0a2e;background-image:radial-gradient(circle at 50% 20%,#3b1a7a 0%,#0f0a2e 60%);background-size:cover;background-position:center}
+.hero img{width:230px;height:230px;object-fit:cover;border-radius:50%;border:5px solid #ffb703;box-shadow:0 0 0 6px #00d4ff,0 20px 60px rgba(0,0,0,.6);margin-bottom:16px}
+.badge{background:#ffb703;color:#111;padding:6px 14px;border-radius:20px;font-size:11px;font-weight:900;letter-spacing:1px}
+.hero h1{font-size:44px;line-height:.95;margin:14px 0 10px;font-weight:950}
+.hero h1 span{background:linear-gradient(90deg,#00d4ff,#ffb703,#ff2e7e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero p{max-width:520px;opacity:.9;font-size:16px;line-height:1.6}
+.hero-btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:20px}
+.btn-primary{background:linear-gradient(90deg,#ff7a00,#ff2e7e);padding:14px 22px;border-radius:30px;font-weight:900}
+.btn-ghost{background:#fff;color:#111;padding:14px 22px;border-radius:30px;font-weight:900}
+.stats{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:28px}
+.stat{background:rgba(255,255,255,.12);backdrop-filter:blur(8px);padding:12px 16px;border-radius:16px;text-align:center;min-width:105px}
+.stat b{font-size:22px;display:block;color:#ffb703}
+.stat small{opacity:.85;font-size:11px}
+
+/* SECTIONS */
+section{padding:50px 18px;max-width:1000px;margin:auto}
+.section-tag{color:#00d4ff;font-weight:900;font-size:12px;letter-spacing:2px}
+h2{font-size:30px;margin:8px 0 12px;line-height:1.1}
+p.lead{opacity:.85;line-height:1.7;font-size:15px}
+.grid{display:grid;gap:14px;margin-top:20px}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.card{background:#1c144a;border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:20px}
+.card .icon{font-size:32px;margin-bottom:10px}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{opacity:.8;font-size:14px;line-height:1.6}
+.card.yellow{background:linear-gradient(135deg,#ffb703,#ff7a00);color:#111}
+.card.yellow p{opacity:.9}
+.card.pink{background:linear-gradient(135deg,#ff2e7e,#7a00ff);color:#fff}
+.card.blue{background:linear-gradient(135deg,#00d4ff,#1a73e8);color:#fff}
+
+/* PURPOSE */
+.purpose{background:#fff;color:#111;border-radius:28px;padding:28px 20px;margin:10px 18px}
+.purpose h2{color:#0f0a2e}
+.pillars{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.pill{background:#0f0a2e;color:#fff;padding:10px 14px;border-radius:20px;font-size:13px;font-weight:700}
+
+/* PROGRAMS */
+.program{border-radius:20px;overflow:hidden;background:#1c144a;border:1px solid rgba(255,255,255,.12)}
+.program img{width:100%;height:170px;object-fit:cover}
+.program .txt{padding:18px}
+.program h3{margin-bottom:6px}
+.program p{opacity:.8;font-size:14px;line-height:1.6}
+.program span{display:inline-block;margin-top:10px;background:#ffb703;color:#111;padding:6px 10px;border-radius:20px;font-size:12px;font-weight:900}
+
+/* TIMELINE */
+.timeline{border-left:3px solid #ffb703;margin:20px 0 0 10px;padding-left:20px}
+.timeline div{margin-bottom:20px;position:relative}
+.timeline div::before{content:"";width:14px;height:14px;background:#ff2e7e;border-radius:50%;position:absolute;left:-29px;top:4px;border:3px solid #fff}
+.timeline b{color:#ffb703}
+
+/* GALLERY */
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.gallery img,.gallery video{width:100%;height:160px;object-fit:cover;border-radius:16px;background:#222}
+.upload-box{background:rgba(255,255,255,.08);border:2px dashed #00d4ff;border-radius:16px;padding:16px;text-align:center;margin-top:14px;display:none}
+body.admin-mode .upload-box{display:block}
+
+/* GOOGLE FORM WINDOW */
+.join{background:linear-gradient(135deg,#ff7a00,#ff2e7e,#7a00ff);border-radius:28px;padding:28px 20px;text-align:center}
+.join h2{color:#fff;font-size:32px}
+.form-shell{background:#fff;border-radius:22px;padding:14px;margin-top:18px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.form-shell h3{color:#0f0a2e;font-size:17px}
+.form-shell small{color:#555;font-size:12px}
+.form-window{position:relative;overflow:hidden;border-radius:14px;border:1px solid #e6e6ef;height:880px;margin-top:10px;background:#fff}
+/* negative top hides Google's header — nudge this number to fine-tune */
+.form-window iframe{position:absolute;top:-90px;left:0;width:100%;height:990px;border:0}
+@media(max-width:640px){.form-window{height:820px}.form-window iframe{height:950px}}
+
+/* CERTIFICATE */
+.cert-panel{background:#1c144a;border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:20px;margin-top:20px}
+.cert-panel label{display:block;font-size:12px;font-weight:900;letter-spacing:1px;color:#00d4ff;margin:0 0 6px}
+.cert-panel input,.cert-panel select{width:100%;padding:13px;border-radius:12px;border:none;font-size:15px;margin-bottom:14px;background:#fff;color:#111}
+.cert-btns{display:flex;gap:10px;flex-wrap:wrap}
+.cert-btns button{border:none;border-radius:12px;padding:13px 16px;font-weight:900;font-size:13px;cursor:pointer;flex:1;min-width:145px}
+.b-gold{background:#ffb703;color:#111}
+.b-print{background:#00d4ff;color:#111;display:none}
+.b-png{background:linear-gradient(90deg,#ff7a00,#ff2e7e);color:#fff;display:none}
+.b-wa{background:#25D366;color:#fff;display:none}
+
+#cert{display:none;width:100%;max-width:900px;margin:26px auto 0;background:#fffdf7;color:#1a1330;
+  border:10px double #b8860b;border-radius:6px;padding:26px;position:relative;text-align:center}
+#cert::before{content:"";position:absolute;inset:10px;border:1px solid rgba(184,134,11,.45);border-radius:4px;pointer-events:none}
+.c-inner{position:relative;padding:10px 14px}
+.c-top{display:flex;align-items:center;justify-content:center;gap:14px}
+.c-logo{width:74px;height:74px;border-radius:50%;object-fit:cover;border:3px solid #b8860b;background:#efe6d2}
+.c-org{text-align:left}
+.c-org b{display:block;font-size:19px;letter-spacing:3px;color:#1a1330}
+.c-org small{font-size:10px;letter-spacing:2px;color:#7a6a3f}
+.c-rule{height:2px;background:linear-gradient(90deg,transparent,#b8860b,transparent);margin:16px 0 12px}
+.c-title{font-size:11px;letter-spacing:5px;color:#b8860b;font-weight:900}
+.c-h{font-family:Georgia,'Times New Roman',serif;font-size:30px;letter-spacing:1px;margin:6px 0 2px;color:#1a1330}
+.c-sub{font-size:12px;letter-spacing:2px;color:#6b5c34}
+.c-name{font-family:Georgia,serif;font-size:34px;color:#7a00ff;margin:16px 0 4px;border-bottom:2px solid #b8860b;display:inline-block;padding:0 20px 6px;word-break:break-word}
+.c-body{font-size:13.5px;line-height:1.9;max-width:660px;margin:10px auto;color:#3a3350}
+.c-body b{color:#1a1330}
+.c-verse{font-family:Georgia,serif;font-style:italic;font-size:12.5px;color:#5c5470;max-width:620px;margin:12px auto;line-height:1.7}
+.c-cols{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;margin-top:26px;text-align:left}
+.c-sig{flex:1}
+.c-line{border-bottom:1.5px solid #1a1330;height:34px;margin-bottom:5px}
+.c-script{font-family:'Segoe Script',cursive;font-size:19px;color:#1a1330;margin-top:-44px;padding-left:14px}
+.c-role{font-size:10.5px;letter-spacing:1px;color:#6b5c34}
+.c-seal{width:104px;text-align:center;flex-shrink:0}
+.seal{width:88px;height:88px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffd980,#b8860b 65%,#8a5f00);
+  color:#2b1d00;display:flex;flex-direction:column;align-items:center;justify-content:center;border:3px solid #7a5300;margin:auto;box-shadow:0 6px 14px rgba(0,0,0,.25)}
+.seal b{font-size:15px;letter-spacing:1px}
+.seal small{font-size:7px;letter-spacing:1px}
+.c-meta{font-size:9.5px;color:#7a6c4c;margin-top:8px;line-height:1.6}
+.c-foot{margin-top:18px;font-size:9px;letter-spacing:1px;color:#8a7b55;border-top:1px solid rgba(184,134,11,.35);padding-top:10px}
+
+/* TESTIMONIALS */
+.testi{background:#1c144a;border-radius:20px;padding:20px}
+.testi p{font-style:italic;line-height:1.6}
+.testi b{color:#ffb703}
+
+/* FOOTER */
+footer{background:#08051f;padding:30px 18px;text-align:center}
+footer small{opacity:.6}
+#adminBtn{background:none;border:none;color:#666;font-size:11px;margin-top:10px;cursor:pointer}
+.admin-bar{display:none;background:#ffb703;color:#111;text-align:center;padding:10px;font-weight:900;position:sticky;top:0;z-index:200;font-size:12px}
+body.admin-mode .admin-bar{display:block}
+.admin-bar select,.admin-bar input[type=file]{font-size:12px;max-width:175px}
+.admin-bar button{background:#111;color:#fff;border:none;padding:7px 12px;border-radius:20px;margin-left:6px;cursor:pointer;font-weight:900;font-size:12px}
+.admin-bar .apply{background:#0f0a2e}
+
+/* PRINT: certificate only */
+@media print{
+  body{background:#fff}
+  body>*:not(#certificate){display:none!important}
+  .noprint{display:none!important}
+  #certificate{padding:0;max-width:100%}
+  #cert{display:block!important;max-width:100%;box-shadow:none;margin:0 auto}
+  @page{size:A4 landscape;margin:8mm}
+}
+</style>
+</head>
+<body>
+
+<!-- ADMIN BAR -->
+<div class="admin-bar">
+  🎨 Change picture:
+  <select id="imgSlot">
+    <option value="logo">Main Logo (hero)</option>
+    <option value="cover1">Program pic 1</option>
+    <option value="cover2">Program pic 2</option>
+    <option value="cover3">Program pic 3</option>
+    <option value="event1">Event photo 1</option>
+    <option value="event2">Event photo 2</option>
+  </select>
+  <input type="file" id="imgFile" accept="image/*">
+  <button class="apply" onclick="applyImage()">Apply</button>
+  <button onclick="resetImages()">Reset</button>
+  <button onclick="logoutAdmin()">Log Out</button>
+</div>
+
+<nav class="noprint">
+  <div class="logo">TEEVO <span>CLUB</span> ✨</div>
+  <div class="nav-links">
+    <a href="#about">About</a><a href="#programs">Programs</a><a href="#join">Join</a><a href="#certificate">Certificate</a><a href="#events">Events</a><a href="#stories">Stories</a>
+  </div>
+  <a href="#join" class="btn-join">JOIN FREE →</a>
+</nav>
+
+<!-- HERO -->
+<header class="hero noprint">
+  <img data-img="logo" src="logo.jpg" alt="TEEVO CLUB - Purposeful Teens Logo" onerror="this.src='https://via.placeholder.com/300?text=TEEVO+CLUB'">
+  <div class="badge">✦ PURPOSEFUL TEENS • SINCE 2024 ✦</div>
+  <h1>WE ARE<br><span>PURPOSEFUL</span><br>TEENS.</h1>
+  <p><b>TEEVO CLUB</b> is not just a club. It is a <b>generational movement</b> — raising teens who know who they are, why they were born, and what they were born to change.</p>
+  <div class="hero-btns">
+    <a href="#join" class="btn-primary">🔥 Join TEEVO Club — It's FREE</a>
+    <a href="#certificate" class="btn-ghost">🎓 Get My Certificate</a>
+    <a href="#about" class="btn-ghost">Our Purpose ↓</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>2024</b><small>Founded</small></div>
+    <div class="stat"><b>100%</b><small>Purpose Driven</small></div>
+    <div class="stat"><b>∞</b><small>Generational Impact</small></div>
+    <div class="stat"><b>1</b><small>Mission: You</small></div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="noprint">
+  <div class="section-tag">WHO WE ARE</div>
+  <h2>Empowering Teens.<br>Changing Generations.</h2>
+  <p class="lead">TEEVO CLUB was born in 2024 with one burning conviction: <b>Teens are not the leaders of tomorrow. They are the leaders of TODAY.</b> We help teens discover purpose, build confidence, grow in faith, learn real-life skills, and become voices that cannot be ignored.</p>
+  <div class="grid">
+    <div class="card yellow"><div class="icon">🎯</div><h3>Our Mission</h3><p>To raise purposeful teens who live with direction, discipline, and destiny — and empower other teens to do the same.</p></div>
+    <div class="card pink"><div class="icon">👁️</div><h3>Our Vision</h3><p>A generation of teens who are not lost, not confused, not wasted — but purposeful, powerful, and prepared to lead Africa and the world.</p></div>
+    <div class="card blue"><div class="icon">🔥</div><h3>Our Fire</h3><p>We don't do boring. We do real talk, real growth, real faith, real skills, real fun — and real transformation.</p></div>
+  </div>
+  <div class="pillars"><span class="pill">✦ PURPOSE</span><span class="pill">✦ FAITH</span><span class="pill">✦ LEADERSHIP</span><span class="pill">✦ DISCIPLINE</span><span class="pill">✦ EXCELLENCE</span><span class="pill">✦ SERVICE</span></div>
+</section>
+
+<!-- PURPOSE -->
+<div class="purpose noprint">
+  <div class="section-tag" style="color:#ff2e7e">THE TEEVO WAY</div>
+  <h2>What Does It Mean To Be A Purposeful Teen?</h2>
+  <p style="line-height:1.7;opacity:.85">A Purposeful Teen knows: <b>1. Who I Am</b> — I am created with value. <b>2. Why I Am Here</b> — I have an assignment. <b>3. Where I Am Going</b> — I have a destination. We don't just motivate you for one day. We walk with you until purpose becomes your lifestyle.</p>
+  <div style="display:grid;gap:12px;margin-top:18px">
+    <div style="background:#f0f2f5;padding:16px;border-radius:16px"><b>🧭 1. Discover</b><br><span style="opacity:.8;font-size:14px">Find your gifts, talents, passions and purpose.</span></div>
+    <div style="background:#f0f2f5;padding:16px;border-radius:16px"><b>💪 2. Develop</b><br><span style="opacity:.8;font-size:14px">Build confidence, character, skills and discipline.</span></div>
+    <div style="background:#f0f2f5;padding:16px;border-radius:16px"><b>🚀 3. Deploy</b><br><span style="opacity:.8;font-size:14px">Use your purpose to serve, lead and change your world.</span></div>
+  </div>
+</div>
+
+<!-- PROGRAMS -->
+<section id="programs" class="noprint">
+  <div class="section-tag">WHAT WE DO</div>
+  <h2>Programs That Build Generations</h2>
+  <div class="grid">
+    <div class="program"><img data-img="cover1" src="logo.jpg" alt="Purpose Sessions"><div class="txt"><h3>🎤 Purpose Sessions</h3><p>Real talks on identity, purpose, peer pressure, relationships, faith, and future. No judgement. Just truth.</p><span>WEEKLY</span></div></div>
+    <div class="program"><img data-img="cover2" src="logo.jpg" alt="Leadership"><div class="txt"><h3>👑 Teen Leadership Academy</h3><p>Public speaking, confidence, discipline, time management, and how to lead your school and community.</p><span>LEADERSHIP</span></div></div>
+    <div class="program"><img data-img="cover3" src="logo.jpg" alt="Skills"><div class="txt"><h3>💻 Skills &amp; Creativity</h3><p>Tech, design, music, business, content creation. Learn skills that will pay you for life.</p><span>SKILLS</span></div></div>
+  </div>
+  <div class="grid">
+    <div class="card"><div class="icon">📖</div><h3>Bible &amp; Faith Growth</h3><p>Grow in faith. Know God. Build a life on values that never fail.</p></div>
+    <div class="card"><div class="icon">🤝</div><h3>Community Outreach</h3><p>We serve. Clean-ups, visits, giving, and showing love in action.</p></div>
+    <div class="card"><div class="icon">🎓</div><h3>Academic Excellence</h3><p>Study hacks, GPA help, exam prep, and mentorship to smash your exams.</p></div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section class="noprint">
+  <div class="section-tag">YOUR JOURNEY</div>
+  <h2>From Lost To Purposeful</h2>
+  <div class="timeline">
+    <div><b>STEP 1 — YOU JOIN</b><br>You say YES to purpose. You join the family.</div>
+    <div><b>STEP 2 — YOU DISCOVER</b><br>You find your gifts and your assignment.</div>
+    <div><b>STEP 3 — YOU GROW</b><br>You build character, confidence and skills.</div>
+    <div><b>STEP 4 — YOU LEAD</b><br>You start leading others. You become TEEVO.</div>
+    <div><b>STEP 5 — YOU MULTIPLY</b><br>You empower other teens. The generation changes.</div>
+  </div>
+</section>
+
+<!-- JOIN: Google Form (writes to your Sheet) -->
+<section id="join" class="noprint">
+  <div class="join">
+    <h2>🔥 Join TEEVO Club — It's FREE</h2>
+    <p style="opacity:.95;margin-top:8px">Fill this once. It goes straight into the TEEVO database and a leader contacts you on WhatsApp.</p>
+    <div class="form-shell">
+      <h3>TEEVO CLUB Membership Form</h3>
+      <small>Takes less than 1 minute • No money, no hidden terms</small>
+      <div class="form-window">
+        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeBWoPvtIHhUVpCh7XG7FvlJigHBbeJeLC-CZecJWfkTuVvKg/viewform?embedded=true" scrolling="auto" title="TEEVO CLUB Membership Form">Loading…</iframe>
+      </div>
+    </div>
+    <p style="margin-top:16px;font-size:13px;opacity:.9">Form not showing on your phone?
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSeBWoPvtIHhUVpCh7XG7FvlJigHBbeJeLC-CZecJWfkTuVvKg/viewform" target="_blank" style="text-decoration:underline">Open it here →</a>
+    </p>
+  </div>
+</section>
+
+<!-- CERTIFICATE -->
+<section id="certificate">
+  <div class="section-tag noprint">YOUR MEMBERSHIP</div>
+  <h2 class="noprint">TEEVO CLUB Certificate 🎓</h2>
+  <p class="lead noprint">Type your name as you want it to appear, generate, then save it as a PDF or an image for your WhatsApp status. Send it to the club so it can be entered in the register.</p>
+
+  <div class="cert-panel noprint">
+    <label>FULL NAME (AS IT SHOULD APPEAR)</label>
+    <input id="nameIn" placeholder="e.g. Emeka Nkeng" autocomplete="name">
+    <label>AGE (OPTIONAL)</label>
+    <input id="ageIn" type="number" min="9" max="25" placeholder="e.g. 15">
+    <label>BRANCH / SCHOOL / CITY</label>
+    <input id="branchIn" value="Buea, Cameroon">
+    <label>I AM JOINING AS</label>
+    <select id="roleIn">
+      <option>Purposeful Teen (Member)</option>
+      <option>Teen Leader</option>
+      <option>Peer Mentor</option>
+      <option>Supporter / Partner</option>
+    </select>
+    <div class="cert-btns">
+      <button class="b-gold" onclick="makeCert()">Generate My Certificate →</button>
+    </div>
+  </div>
+
+  <div id="cert">
+    <div class="c-inner">
+      <div class="c-top">
+        <img class="c-logo" data-img="logo" src="logo.jpg" alt="TEEVO CLUB" onerror="this.style.display='none'">
+        <div class="c-org">
+          <b>TEEVO CLUB</b>
+          <small>PURPOSEFUL TEENS • EST. 2024 • BUEA, CAMEROON</small>
+        </div>
+      </div>
+      <div class="c-rule"></div>
+      <div class="c-title">OFFICIAL MEMBERSHIP</div>
+      <div class="c-h">Certificate of Admission
